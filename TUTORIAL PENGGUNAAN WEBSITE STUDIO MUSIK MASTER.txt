@@ -1,0 +1,38 @@
+TUTORIAL PENGGUNAAN WEBSITE STUDIO MUSIK MASTER
+
+Akun demo admin
+Username : admin
+Password : admin123
+
+Akun demo pengguna
+Username : ido
+Password : bismillah
+
+Akun demo pengguna 2
+Username : nadya
+Password : bismillah
+
+Langkah - langkah login sebagai admin
+1. masuk ke url 
+2. login menggunakan akun admin (username : admin, pass : 
+admin123)
+3. tampilan admin dapat memantau data ruangan, studio 
+dan 
+pelanggan serta jadwal operasional, admin juga bisa 
+mengelola data 
+booking yang masuk dari pelanggan (menyutujui atau 
+menolak)
+
+Langkah - langkah login sebagai user
+1. masuk ke url
+2. login menggunakan akun demo / bisa mendaftar akun 
+baru
+3. dashboard pengguna bisa melihat daftar studio yang 
+tersedia dan 
+melakukan booking studio
+4. melakukan booking dengan memilih menu booking saya
+5. pilih waktu booking yang diinginkan (note : tidak bisa 
+booking 
+dengan tanggal/jam yang sudah berlalu)
+6. menunggu persetujuan dari admin
+
